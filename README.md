@@ -12,6 +12,8 @@ A `withAuth` that returns the handler unchanged is.
 
 Published by [Darkhouse Enterprises](https://darkhouseenterprises.ai). MIT licensed.
 
+**Repo:** https://github.com/Darkhouseenterprises/craft-trace
+
 ## The three states, per joint
 
 | State | Meaning |
@@ -62,7 +64,7 @@ The scanner is a noisy assistant. Empty-catch on `timingSafeEqual`, `as unknown 
 ## Use it as a Claude / Grok skill
 
 ```bash
-git clone https://git.darkhouseenterprises.ai/DarkhouseEnterprises/craft-trace.git ~/.claude/skills/craft-trace
+git clone https://github.com/Darkhouseenterprises/craft-trace.git ~/.claude/skills/craft-trace
 ```
 
 Grok scans `~/.claude/skills/` by default. Then `/craft-trace` on a repo, or just ask to evaluate the piece.
