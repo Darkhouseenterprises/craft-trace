@@ -1,0 +1,7 @@
+Public skill artefact — no deploy surface.
+
+CHARON enrolment is refused here on purpose: this repository is world-readable,
+and the estate's Genesis runners are self-hosted. A public repo with
+pull_request Actions on those runners is a fork-PR attack on the cluster.
+
+The skill itself lives internally in SKILLS/craft-trace as well.
